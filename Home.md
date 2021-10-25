@@ -28,12 +28,18 @@ Provide suitable evidence in the form of screenshots that you have:
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/movies4.png)
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/movies5.png)
 
-Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+Links to code:
+Data
+https://github.com/BNU-550/asp-razor-movies-VincentA55/tree/master3/Data
 
+Pages
+https://github.com/BNU-550/asp-razor-movies-VincentA55/tree/master3/Pages
+
+Model
+https://github.com/BNU-550/asp-razor-movies-VincentA55/tree/master3/Models
  
+
 ## Task 2 MVC Movies (8 Marks)
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
