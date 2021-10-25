@@ -13,11 +13,18 @@ Provide suitable evidence in the form of screenshots that you have:
 
 1. Successfully created a Razor Pages App
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/movies1.png)
+
 2. Added a model
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/movies2.png)
+
 3. Scaffolded the model 
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/movies3.png)
+
 4. Added your 3 favourite movies
+
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/movies4.png)
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/movies5.png)
 
