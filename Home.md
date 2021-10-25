@@ -4,13 +4,15 @@
 
 ## Task 1 Razor Pages Movies (8 Marks)
 
-Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:´
+Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 
 
 [ASP.NET Core 5.0 Razor Pages Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-5.0)     
 [GitHub Classroom Repository Link](https://classroom.github.com/a/Q4VLQ4bn)
 
 Provide suitable evidence in the form of screenshots that you have:
+
+
 **Razor Movies VincentA55 master3 Branch** 
 
 1. Successfully created a Razor Pages App
@@ -32,6 +34,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 
 Links to code:
+
 Data
 https://github.com/BNU-550/asp-razor-movies-VincentA55/tree/master3/Data
 
