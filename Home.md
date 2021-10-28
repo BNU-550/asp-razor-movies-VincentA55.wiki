@@ -49,13 +49,20 @@ https://github.com/BNU-550/asp-razor-movies-VincentA55/tree/master3/Models
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 
-[ASP.NET Core 5.0 MVC Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio)     
-[GitHub Classroom Repository Link](https://classroom.github.com/a/XsXjq5mZ)
-
 Provide suitable evidence in the form of screenshots that you have:
 1. Created an MVC App
+
+![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/mvc4.png)
+
+
 2. Added and model
+
+![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/mvc3.png)
+
 3. Scaffolded a model
+
+![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/mvc2.png)
+
 4. Added your three favourite movies
 
 Screenshot your code and working UI where appropriate
