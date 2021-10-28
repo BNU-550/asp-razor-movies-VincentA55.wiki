@@ -45,6 +45,10 @@ Model
 https://github.com/BNU-550/asp-razor-movies-VincentA55/tree/master3/Models
  
 
+
+***
+
+
 ## Task 2 MVC Movies (8 Marks)
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
@@ -69,8 +73,11 @@ Provide suitable evidence in the form of screenshots that you have:
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/mvc3.png)
 
 Master : https://github.com/BNU-550/asp-mvc-movies-VincentA55/tree/master
+
 Movie Views : https://github.com/BNU-550/asp-mvc-movies-VincentA55/tree/master/Views/Movies
+
 MoviesController  : https://github.com/BNU-550/asp-mvc-movies-VincentA55/blob/master/Controllers/MoviesController.cs
+
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
