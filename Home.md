@@ -57,13 +57,16 @@ Provide suitable evidence in the form of screenshots that you have:
 
 2. Added and model
 
-![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/mvc3.png)
+![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/mvc2.png)
 
 3. Scaffolded a model
 
-![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/mvc2.png)
+![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/mvc1.png)
 
 4. Added your three favourite movies
+
+
+![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/mvc3.png)
 
 Screenshot your code and working UI where appropriate
 
