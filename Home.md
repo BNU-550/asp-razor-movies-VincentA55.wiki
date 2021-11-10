@@ -86,11 +86,14 @@ Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
 ASP.NET Core 5.0 Razor Pages Contoso Tutorial 
 
 Provide suitable evidence in the form of screenshots that you have:
+
 5. Successfully setup the ASP.NET core web app
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso7.png)
 
 
 6. Configured a model
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso4.png)
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso1.png)
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso2.png)
@@ -98,20 +101,23 @@ Provide suitable evidence in the form of screenshots that you have:
 
 
 7. Scaffolded the model 
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso5.png)
 
 
 8. Initialised a database and seeded the database
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso6.png)
 
 
 Use test data where the first five student names are people you know.
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso8.png)
 
 Screenshot your code and working UI where appropriate
 
-[Main Repository](https://github.com/VincentA55/ContosoUniversity)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+Main Repository : https://github.com/VincentA55/ContosoUniversity
+Data : https://github.com/VincentA55/ContosoUniversity/tree/master/Data
 
 ## Task 4 MVC Contoso (10 marks)
 
