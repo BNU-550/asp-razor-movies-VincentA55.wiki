@@ -95,9 +95,13 @@ Provide suitable evidence in the form of screenshots that you have:
 6. Configured a model
 
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso4.png)
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso1.png)
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso2.png)
+
 ![](https://github.com/BNU-550/asp-razor-movies-VincentA55/blob/master3/Images/razorcontoso3.PNG)
+
 
 
 7. Scaffolded the model 
@@ -117,6 +121,7 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 Main Repository : https://github.com/VincentA55/ContosoUniversity
+
 Data : https://github.com/VincentA55/ContosoUniversity/tree/master/Data
 
 ## Task 4 MVC Contoso (10 marks)
