@@ -128,7 +128,7 @@ Data : https://github.com/VincentA55/ContosoUniversity/tree/master/Data
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
 
-ASP.NET Core 5.0 MVC Contoso Tutorial 
+[ASP.NET Core 5.0 MVC Contoso Tutorial ](https://youtu.be/vPUGZELyy9c)
 
 Provide suitable evidence in the form of screenshots that you have:
 5. Successfully setup the ASP.NET core web app
