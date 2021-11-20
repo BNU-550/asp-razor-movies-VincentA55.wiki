@@ -140,7 +140,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-Main Repository : https://github.com/VincentA55/ASP-MVC-ContosoUniversity
+Main Repository :https://github.com/BNU-550/asp-mvc-contoso-VincentA55
 
 
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
